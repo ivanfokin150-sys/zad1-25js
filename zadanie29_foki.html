@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Ivan Fokin</title>
+</head>
+<body>
+    <script>
+
+document.write('<h1>1. W jaki sposób można określić właściwość danego obiektu (dwa sposoby wraz z przykładami)? (odpowiedź poniżej)</h1><u>Właściwość danego obiektu można określić (wpisać daną do pola odpowiedzialnego za właściwość)</u><br><b>Sposób 1</b><br>Używając zapisu postaci:<br>a) <b>nazwa_obiektu.nazwa_właściwości="tekst"</b> -> dla właściwości typu tekstowego np. auto.marka="Opel Omega";<br>b) <b>nazwa_obiektu.nazwa_właściwości=liczba;</b> -> dla właściwości typu liczbowego np. auto.rok=1996; auto.cena=25000; <br><br><b>Sposób 2</b><br>używając zapisu postaci:<br><b>nazwa_obiektu["nazwa_właściwości"]</b>; np. auto["cena"]=25000; ');
+
+document.write('<h1>2. W jaki sposób można odwołać się do pól (właściwości) i metod? (odpowiedź poniżej)</h1><u>Odwołanie do pól (właściwości) i metod.</u><br>Do <u>właściwości i metod</u> można się odwołać podobnie jak do zwykłych zmiennych i funkcji, trzeba tylko przed ich nazwą umieścić nazwę obiektu, którego są elementami (np. zmienną, która przechowuje dany obiekt), i <u>kropkę</u>.<br><br>np. console.log(samochod1.kolor); -> wyświetla kolor obiektu samochod ');
+
+document.write('<h1>3. Wymień cechy charakterystyczne konstruktora. (odpowiedź poniżej)</h1><u>Cechy charakterystyczne konstruktora:</u><ul><li>jest wywoływany (uruchamiany) automatycznie w chwili tworzenia obiektu danej klasy - na rzecz tego obiektu</li><li>nazywa się tak samo jak klasa</li><li>nie zwraca żadnej wartości</li><li>może przyjmować argumenty - tak jak zwykła funkcja czy metoda, aby następnie powołać do życia obiekt za pomocą operatora <b>new</b></li></ul> ');
+
+document.write('<h1>4. Konstruowanie obiektu na podstawie przykładu -> obiekt ma trzy pola oraz jedną metodę</h1><b>Przykład</b><br><u>Temat: Konstruowanie obiektów -> obiekt ma trzy pola oraz jedną metodę</u><br><br> var osoba_1 =<br>&lbrace;<br>nazwisko: "Kowalski",<br>imie: "Jan",<br>zawod: "piekarz",<br>wyswietl: function ()<br> {<br> document.write(this.nazwisko + " " + this.imie)<br>&rbrace;<br>&rbrace;<br>Uwaga1: Słowo kluczowe this -> pozwala odwołać się do pola lub metody obiektu z wnętrza tego obiektu<br>Uwaga2: Metody i pola muszą być oddzielone przecinkami w obrębie jednego obiektu.');
+
+</script>
+</body>
+</html>
+
