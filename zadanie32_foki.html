@@ -1,0 +1,43 @@
+<!DOCTYPE html> 
+<html lang="pl"> 
+  <head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title size="2xl">Ivan Fokin</title> 
+  </head> 
+<body bgcolor="yellow"> 
+  <div style="color:green;font-size:47px;"> 
+   <script type="text/javascript"> 
+              function model(model_f,numer_i,kolor_k)   //początek konstruktora 
+  { 
+   this.model=model_f; 
+   this.numer=numer_i; 
+   this.kolor=kolor_k;   
+  }                                         //koniec konstruktora 
+              model.prototype.wypisz = function () //definicja metody 
+      { 
+         alert(this.model + " " + this.numer+ " " + this.kolor); 
+      }; 
+  var ciezarowka1 = new model("Volvo FH16 750", "GD 8429K", "Biały"); // nowy obiekt ciezarowka1 
+  var ciezarowka2 = new model("Iveco S-Way 490", "PO 3741M", "Czarny"); // nowy obiekt ciezarowka2 
+ 
+ ciezarowka1.wypisz(); // uruchomienie metody wypisz() dotyczącej ciezarowka1 z użyciem alert(); 
+ ciezarowka2.wypisz(); // uruchomienie metody wypisz() dotyczącej ciezarowka2 z użyciem alert(); 
+                document.write("Moje nazwisko to FOKIN  mam numer 2 a obiekt to Ciezarowka_wyswietl_nazwisko"+"<br>"); 
+                document.write("dostęp do pól ciezarowka1 i  ciezarowka2"+"<br>"); 
+                document.write("czyli wypisanie danych"+"<br>"); 
+ 
+// poniżej dostęp/wypisanie danych  do pól osoby1 i  osoba2 
+ document.write("model pierwszy =>"+"   "+ciezarowka1.model+"   "+ciezarowka1.numer+"   "+ciezarowka1.kolor+"<br>"); 
+ document.write("model drugi =>"+"   "+ciezarowka2.model+"   "+ciezarowka2.numer+"   "+ciezarowka2.kolor+"<br>"); 
+   </script> 
+ </div> 
+ <div style="color:blue;font-size:41px;"><br>    
+programowanie obiektowe: 
+Słowo kluczowe prototype stosowane jest do:<br> 
+utworzenia dodatkowej funkcjonalności dla obiektu np. String czy Array <br> 
+Słowo kluczowe new stosowane jest do:<br> 
+utworzenia nowego obiektu na podstawie konstruktora <br> 
+</div> 
+</body> 
+</html> 
