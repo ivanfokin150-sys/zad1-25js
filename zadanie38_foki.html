@@ -1,0 +1,29 @@
+<!DOCTYPE html> 
+<html lang="pl"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Ivan Fokin</title>
+<style> 
+       #demo_fokin { 
+       color: red; 
+       font-size: 40px;   
+      } 
+</style>
+</head> 
+  <body>
+      <div style="color:red;font-size:1cm; text-align:center;">Ivan Fokin</div><br> 
+      <div style="color:green;font-size:12mm;">Pojęcie rozdzielczość ekranu/monitora oznacza, że jest ilośc pikseli (punktów świetlnych), z których składa się obraz wyświetlany na monitorze w poziomie i w pionie.</div><br> 
+       <div style="color:blue;font-size:50px;">Pojęcie szerokość/wysokość ekranu przeglądarki w pikselach to rozmiar obszaru wewnątrz okna przeglądarki internetowej, w którym faktycznie wyświetlana jest strona internetowa.</div>
+<p id="demo_fokin"></p>
+<img src="ekran.png" alt="zrzut" width="952" height="477">
+  <script> 
+ var w = window.innerWidth; 
+ var h = window.innerHeight; 
+ var x = document.getElementById("demo_fokin"); 
+ x.innerHTML = "szerokość przeglądarki: " + w + ", wysokość: " + h + "."; 
+            </script>
+
+   </body> 
+ </html> 
+<!--  Fokin Z38_JS  --> 
